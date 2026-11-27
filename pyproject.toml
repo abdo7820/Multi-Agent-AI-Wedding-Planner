@@ -1,0 +1,24 @@
+[project]
+name = "multi-agent-ai-wedding-planner"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Abdomo7820", email = "your_email@example.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "dotenv>=0.9.9",
+    "langchain>=1.4.10",
+    "langchain-openai>=1.7.4",
+    "langchain-openrouter>=0.2.9",
+    "streamlit>=1.65.0",
+    "tavily>=1.1.0",
+]
+
+[project.scripts]
+multi-agent-ai-wedding-planner = "multi_agent_ai_wedding_planner:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
