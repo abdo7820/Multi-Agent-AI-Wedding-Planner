@@ -16,13 +16,8 @@
 
 ## 🏗️ System Architecture
 
-<p align="center">
-  <img
-    src="assets/architecture.png"
-    alt="Multi-Agent AI Wedding Planner System Architecture"
-    width="100%"
-  />
-</p>
+<img width="1536" height="1024" alt="Multi-Agent AI Wedding Planner Architecture" src="https://github.com/user-attachments/assets/e48dd11d-f7b9-4c39-8b82-156fe5c2a7fd" />
+
 
 ---
 
